@@ -1,0 +1,19 @@
+# Ignore assets and large binaries
+/Content/
+/Binaries/
+/Build/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+*.uasset
+*.umap
+*.upk
+*.pak
+*.exe
+*.dll
+
+# Ignore IDE-specific files (e.g., Visual Studio)
+/.vs/
+*.sln
+*.vcxproj
+*.vcxproj.*
